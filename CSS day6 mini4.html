@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day6 Miniproject4</title>
+    <style>
+        .container{
+            width:1500px;
+            height:700px;
+            border:none;
+
+        }
+        header{
+            width:1500px;
+            height:60px;
+            background-color: rgb(33, 156, 33);
+        }
+        .box{
+            display:grid;
+            grid-template-columns: 350px 350px 350px;
+            gap: 150px;
+            width:1200px;
+            height:400px;
+            background-color: white;
+            color:black;
+
+        }
+        .card1{
+            display:grid;
+            width:450px;
+            height:250px;
+            background-color: aliceblue;
+            border-radius: 5px;
+            margin-left:30px;
+            margin-top:50px;
+            border:1px solid grey;
+            box-shadow: 5px 5px 5px 5px grey;
+            align-items: center;
+            justify-items: center;
+            
+        }
+        .card2{
+            width:450px;
+            height:250px;
+            background-color: aliceblue;
+            border-radius: 5px;
+            margin-left:10px;
+            margin-top:50px;
+            border:1px solid grey;
+             box-shadow: 5px 5px 5px 5px grey;
+             display:grid;
+             align-items: center;
+            justify-items: center;
+        }
+        .card3{
+            width:450px;
+            height:250px;
+            background-color: aliceblue;
+            border-radius: 5px;
+            margin-right:10px;
+            margin-top:50px;
+            border:1px solid grey;
+             box-shadow: 5px 5px 5px 5px grey;
+             display:grid;
+             align-items: center;
+            justify-items: center;
+        }
+        footer{
+            width:1500px;
+            height:60px;
+            background-color: black;
+            color:white;
+            text-shadow: 5px 5px 5px rgb(228, 11, 11);
+            position: absolute;
+            top:550px;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Mini Project 4 : Services Page</h1>
+    <div class="container">
+        <header>
+            <h2 style="text-align: center;">Our Services</h2>
+        </header>
+        <h2 style="text-align: center;">What we Offer</h2>
+        <div class="box">
+            
+            <div class="card1">
+                <img src="webdev.jfif" width="100" height="100" alt="service1">
+                <h2>Web Developement</h2>
+                <p>We build modern and responsive websites tailored to your needs.</p>
+
+            </div>
+            <div class="card2">
+ <img src="graphic design.jfif" width="100" height="100" alt="service2">
+                <h2>Graphic Design</h2>
+                <p>Our design team creates stunning graphics to bring your vision to life.</p>
+            </div>
+            <div class="card3">
+                <img src="seo opt.jfif" width="100" height="100" alt="service3">
+                <h2>SEO Optimization</h2>
+                <p>Boost your online presence with our expert SEO optimization services.</p>
+ 
+            </div>
+        </div>
+         <footer>
+            <p style="text-align: center;">&copy; Vetri Technology Solutions. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

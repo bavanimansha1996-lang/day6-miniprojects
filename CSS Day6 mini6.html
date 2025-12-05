@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day6 Miniproject6</title>
+    <style>
+        .container{
+    display: grid;
+    width:100vw;
+    height:100vh;
+    border:none;
+    align-items: center;
+    justify-content: center;
+}
+.card1{
+margin-top:20px;
+    border-radius:15px;
+    display: block;
+    width:300px;
+    height:400px;
+    background-color: black;
+    color:black;
+    box-shadow: 10px 10px 10px rgb(167, 144, 144);
+    text-align:center ;
+     position: relative;
+    background: linear-gradient(to right, rgb(209, 131, 131), rgb(117, 117, 219),lightblue,lightgreen);
+    
+}
+     
+.card2{
+    border-radius:15px;
+    display: block;
+    width:300px;
+    height:400px;
+    background-color: black;
+    color:black;
+    box-shadow: 10px 10px 10px rgb(167, 144, 144);
+    text-align:center ;
+     position: relative;
+     background: linear-gradient(to right, rgb(209, 131, 131), rgb(117, 117, 219),lightblue,lightgreen);
+}
+.card3{
+    border-radius:15px;
+    display: block;
+    width:300px;
+    height:400px;
+    background-color: black;
+    color:black;
+    box-shadow: 10px 10px 10px rgb(167, 144, 144);
+    text-align:center ;
+     position: relative;
+    background: linear-gradient(to right, rgb(209, 131, 131), rgb(117, 117, 219),lightblue,lightgreen);
+}
+img{
+    border-radius: 50%;
+}
+.button{
+    background-color: rgb(27, 163, 226);
+    border:2px solid black;
+    color:black;
+    text-decoration: none;
+}
+.card1:hover{
+    color:maroon;
+    
+    transform: scale(1.05);
+    
+}
+.card2:hover{
+    color:maroon;
+    
+    transform: scale(1.05);
+     
+}
+.card3:hover{
+    color:maroon;
+   
+    transform: scale(1.05);
+    
+}
+ @media (min-width:768px) and (min-width:992px){
+            .container{
+                grid-template-columns: 300px 300px 300px;
+                column-gap: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Mini Project 6: Team Members Grid</h1>
+    <div class="container">
+        <div class="card1">
+            <section>
+       <img src="girl1.jfif" width="100px" height="100px" alt="riya">
+<h2>Riya</h2>
+<article>
+  <p>Software Engineer</p>
+  </article>
+  <a href="Know More" type="submit" class="button">Learn More</a>
+  </section>
+        </div>
+        <div class="card2">
+<section>
+       <img src="boy1.jfif" width="100px" height="100px" alt="micheal">
+<h2>Micheal</h2>
+<article>
+  <p>Team Leader</p>
+  </article>
+  <a href="Know More" type="submit" class="button">Learn More</a>
+  </section>
+        </div>
+        <div class="card3">
+<section>
+       <img src="girl2.jfif" width="100px" height="100px" alt="martina">
+<h2>Martina</h2>
+<article>
+  <p>Project Lead</p>
+  </article>
+  <a href="Know More" type="submit" class="button">Learn More</a>
+  </section>
+        </div>
+    </div>
+
+    
+</body>
+</html>

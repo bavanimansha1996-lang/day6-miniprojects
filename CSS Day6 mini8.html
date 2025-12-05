@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day6 Miniproject8</title>
+    <style>
+        tr:nth-child(odd){
+            background-color: rgb(153, 196, 197);
+        }
+        tr:nth-child(even){
+            background-color:white;
+        }
+        table{
+            width:80%;
+            height:50%;
+            display: flexbox;
+            flex-direction: row;
+            border:1px solid grey;
+            
+        }
+        @media(min-width:575px) and (max-width:1200px){
+            table{
+                grid-template-rows: 20px 20px 20px 20px 20px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Mini Project 8: Feature Comparison Table</h1>
+    <h2>Influencers Book of world Records Online Achievers pack details</h2>
+    <table border="none">
+        <tr>
+            <th><b>S.No</b></th>
+            <th><b>Inclusion Type</b></th>
+            <th><b>Silver</b></th>
+            <th><b>Gold</b></th>
+            <th><b>Platinum</b></th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Golden Momento</td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52);">check</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52);">check</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52); background-color: darksalmon;">check</i></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Premium Trophy</td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52);">check</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52); background-color: darksalmon;">check</i></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Engraved Pen & Key Ring</td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52); background-color: darksalmon;">check</i></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Very Big Premium Momento</td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+            <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+             <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8); background-color: darksalmon;">close</i></td>
+ </tr>
+ <tr>
+    <td>5</td>
+    <td>Verified Upload on Instagram</td>
+    <td><i class="material-icons" style="font-size:60px;color:rgb(197, 8, 8);">close</i></td>
+    <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52);">check</i></td>
+    <td><i class="material-icons" style="font-size:60px;color:rgb(9, 206, 52); background-color: darksalmon;">check</i></td>
+</tr>
+    </table>
+</body>
+</html>
